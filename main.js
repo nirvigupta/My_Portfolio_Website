@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:8080/api";
+const API_BASE_URL = "https://my-portfolio-website-4e95.onrender.com";
 
 const technicalSkills = [
   { name: "Java", level: 90 },
